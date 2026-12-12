@@ -1,13 +1,13 @@
 {% set name = "pystan" %}
-{% set version = "3.10.0" %}
+{% set version = "3.14.1" %}
 
 package:
   name: {{ name }}
   version: {{ version }}
 
 source:
-  url: https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 2e6c1cdbec8b2769f134b35a19e59e6655074da0c2f807af78dc310a99a8eb79
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: 8342aaaee11eea7c472c4979b8917475db38556cb6b6809708422981e461bd5e
 
 build:
   number: 0
